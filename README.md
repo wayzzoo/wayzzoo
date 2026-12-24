@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://t.me/wayzzoo">Telegram</a>　·　
-  <a href="https://wayzzoo.github.io">Website</a>　·　
   <a href="https://www.linkedin.com/in/alex-krasilov-%F0%9F%90%B9-17029b3a8/">LinkedIn</a>　·　
   <a href="https://github.com/wayzzoo?tab=repositories">All repositories ↗</a>
 </p>
