@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 212" width="1200" height="212" role="img"><title>Loomgram / Windows</title>
+  <defs><clipPath id="frame"><rect width="1200" height="212" rx="24"/></clipPath>
+  <linearGradient id="silk" x2="95%" y2="35%"><stop stop-color="#ebbfc9"/><stop offset=".52" stop-color="#dfaabe"/><stop offset="1" stop-color="#aba9d2"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#aaa6c1" opacity=".34"/></pattern></defs>
+  <g clip-path="url(#frame)">
+<rect width="1200" height="212" fill="url(#silk)"/>
+<text x="48" y="49" fill="#292836" font-family="Consolas,monospace" font-weight="700" font-size="18" letter-spacing="3">CURRENT PROJECT</text>
+<text x="44" y="131" fill="#292836" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="84" letter-spacing="-4">Loomgram</text>
+<text x="50" y="181" fill="#292836" font-family="Consolas,monospace" font-weight="500" font-size="21" letter-spacing="0">Windows   /   C#   +   Rust   +   C++</text>
+<g transform="translate(839 104) skewX(-24) rotate(-14)">
+<rect x="-135" y="-34" width="244" height="132" rx="31" stroke="#292836" stroke-width="3" fill="#bcb4d3"/><rect x="-125" y="-43" width="244" height="132" rx="31" stroke="#292836" stroke-width="3" fill="#bcb4d3"/><rect x="-115" y="-52" width="244" height="132" rx="31" stroke="#292836" stroke-width="3" fill="#bcb4d3"/><rect x="-105" y="-61" width="244" height="132" rx="31" stroke="#292836" stroke-width="3" fill="#bcb4d3"/><rect x="-95" y="-70" width="244" height="132" rx="31" stroke="#292836" stroke-width="3" fill="#bcb4d3"/><rect x="-85" y="-79" width="244" height="132" rx="31" stroke="#292836" stroke-width="3" fill="#bcb4d3"/><rect x="-75" y="-88" width="244" height="132" rx="31" stroke="#292836" stroke-width="3" fill="#292836"/>
+<g fill="#e6b5c7"><rect x="-47" y="-62" width="119" height="35" rx="17"/><rect x="15" y="-17" width="124" height="35" rx="17" fill="#c0bcdf"/></g></g>
+<path d="M1110 85l47-47m-44 0h44v44" fill="none" stroke="#292836" stroke-width="6"/></g></svg>
