@@ -9,13 +9,11 @@
 
 ## Hey, I'm Alex.
 
-I wanted Telegram for macOS on my Windows laptop. A few days later I was changing the way a C++ renderer draws a blurry circle.
+I build native Windows apps and write backend services in Go. I’m also interested in graphics programming and ARM64 virtualization.
 
 <a href="https://github.com/wayzzoo/Loomgram"><img src="./assets/loomgram.svg" width="100%" alt="Loomgram — a native Telegram client for Windows. Open the repository." /></a>
 
-I'm building [Loomgram](https://github.com/wayzzoo/Loomgram), an unofficial Windows client that runs original Telegram for macOS UI components using [Loom](https://github.com/TelegramMessenger/loom-rs). WinUI 3 hosts the app, and TDLib handles Telegram.
-
-That blurry circle was a chat avatar. My first attempt at `.blur()` blurred the initials perfectly, but the photo stayed sharp. Turns out WinUI draws the photo on a separate layer. [I wrote to the Loom developers about it.](https://github.com/TelegramMessenger/loom-rs/issues/3)
+My main project is [Loomgram](https://github.com/wayzzoo/Loomgram), an unofficial Telegram client for Windows. I’m porting UI components from Telegram for macOS and extending [Loom](https://github.com/TelegramMessenger/loom-rs)’s Rust compiler and C++ renderer to support them.
 
 ## Elsewhere in my repos
 
